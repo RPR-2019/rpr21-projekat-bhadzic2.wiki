@@ -24,6 +24,6 @@ Dodijeljena tema: "Aplikacija za kreiranje rasporeda časova"
 
 12. Od kojih se neispravnosti podataka želite zaštititi?
 
-13. Ako imate dodatnih želja vezano za strukturu i funkcionalnost aplikacije, kao i ostale detalje, molimo navedite ih.
+13. Koje je podatke pri registraciji potrebno unijeti?
 
-14. Koje je podatke pri registraciji potrebno unijeti?
+14. Ako imate dodatnih želja vezano za strukturu i funkcionalnost aplikacije, kao i ostale detalje, molimo navedite ih.
